@@ -1,0 +1,47 @@
+# Local environments and Python/Jupyter state
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+~$*
+
+# Credentials and private configuration
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*service_account*.json
+
+# Acquired data, runtime outputs and trained research weights
+data/
+datasets/
+raw/
+runtime/
+cache/
+*.zip
+*.tar
+*.gz
+*.npy
+*.npz
+*.keras
+*.h5
+*.hdf5
+checkpoints/
+logs/
+*.log
+
+# Internal working material
+.codex*/
+.submission_staging/
+AGENTS.md
+MASTER_PLAYBOOK.md
+HANDOVER.md
+reports/
+reviews/
+node_modules/
